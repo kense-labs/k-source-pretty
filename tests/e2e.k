@@ -11,5 +11,6 @@ fn main() {
     let bad = source_pretty::format_node(0, 0, 10, 2);
     assert(!bad.ok && bad.rc == 1);
     assert(source_pretty::pretty_diagnostic(bad.rc) == "invalid_pretty_dimensions");
+    assert(source_pretty::pretty_diagnostic(99) == "unknown_error");
     print("E2E OK");
 }
