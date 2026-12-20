@@ -1,0 +1,8 @@
+{
+  "scope": "源码排版引擎（Wadler 风格折行决策），根据当前缩进、行宽上限与节点扁平宽度决定单行展平或折行缩进排版。",
+  "domain": "行宽上限、缩进列数与节点展平宽度共 36 组排版决策验证。",
+  "mutant": [
+    "    let fits_flat = indent + flat_width <= max_width;",
+    "    let fits_flat = flat_width <= max_width;"
+  ]
+}
