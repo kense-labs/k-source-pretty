@@ -1,7 +1,7 @@
 namespace source_pretty;
 
 import std;
-import .internal.core;
+import .internal.source_pretty_core;
 
 struct PrettyPlan {
     ok:     bool = false,
@@ -24,5 +24,5 @@ fn format_node(max_width: i64, indent: i64, flat_width: i64, child_count: i64) -
     if fits_flat {
         return PrettyPlan { ok: true, rc: 0, broken: false, lines: 1 };
     }
-    return PrettyPlan { ok: true, rc: 0, broken: true, lines: core::broken_lines(child_count) };
+    return PrettyPlan { ok: true, rc: 0, broken: true, lines: source_pretty_core::broken_lines(child_count) };
 }

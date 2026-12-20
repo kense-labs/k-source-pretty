@@ -1,4 +1,4 @@
-namespace core;
+namespace source_pretty_core;
 
 import std;
 
