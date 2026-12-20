@@ -1,6 +1,6 @@
 # k-source-pretty
 
-K0905 · 源码排版引擎 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
+K0905 · 源码排版引擎 · **v0.1.1** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
 
 源码排版引擎（Wadler 风格折行决策），根据当前缩进、行宽上限与节点扁平宽度决定单行展平或折行缩进排版。
 
@@ -11,7 +11,7 @@ K0905 · 源码排版引擎 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [�
 在消费项目运行以下命令安装并锁定兼容版本，随后在源码中 `import source_pretty;`：
 
 ```sh
-k add kense-labs/k-source-pretty --version "^0.1.0"
+k add kense-labs/k-source-pretty --version "^0.1.1"
 k lock
 k audit
 ```
